@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://username.github.io/ohbi/sitemap.xml
+Sitemap: https://peakhub123.github.io/ohbi/sitemap.xml
