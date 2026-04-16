@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Health Biotherapeutics Initiative — Advancing Biotherapeutics Across Species</title>
+  <meta name="description" content="The One Health Biotherapeutics Initiative advances research in gene preservation, cloning, longevity, anti-aging, immunotherapy, and autologous cellular and gene therapies for veterinary and human medicine.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="One Health Biotherapeutics Initiative (OHBI)">
+  <meta property="og:description" content="Advancing biotherapeutics across species — bridging veterinary and human medicine through cutting-edge gene and cellular research.">
+  <meta property="og:url" content="https://username.github.io/ohbi/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://username.github.io/ohbi/">
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+
+  <!-- Inline anti-FOUC theme script -->
+  <script>!function(){var t=localStorage.getItem('ohbi-theme');document.documentElement.classList.toggle('dark',t?'dark'===t:matchMedia('(prefers-color-scheme: dark)').matches)}();</script>
+
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+
+  <script defer src="assets/js/theme.js"></script>
+  <script defer src="assets/js/nav.js"></script>
+
+  <!-- JSON-LD Organization schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "One Health Biotherapeutics Initiative",
+    "alternateName": "OHBI",
+    "url": "https://username.github.io/ohbi/",
+    "description": "An academic initiative advancing research in gene preservation, cloning, longevity, anti-aging, immunotherapy, and autologous cellular and gene therapies for both veterinary and human medicine.",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "info@onehealthbio.org",
+      "contactType": "general"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="header-inner">
+
+        <a href="index.html" class="site-logo" aria-label="One Health Biotherapeutics Initiative — Home">
+          <svg viewBox="0 0 200 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <g transform="translate(0,4)">
+              <path d="M4 4 Q10 10 16 16 Q22 22 28 28" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+              <path d="M28 4 Q22 10 16 16 Q10 22 4 28" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.5"/>
+              <line x1="4" y1="4" x2="28" y2="4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.35"/>
+              <line x1="4" y1="16" x2="28" y2="16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.35"/>
+              <line x1="4" y1="28" x2="28" y2="28" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.35"/>
+            </g>
+            <text x="38" y="16" font-family="Georgia,'Source Serif 4',serif" font-size="13" font-weight="700" fill="currentColor" letter-spacing="0.3">ONE HEALTH</text>
+            <text x="38" y="30" font-family="Georgia,'Source Serif 4',serif" font-size="9" fill="currentColor" letter-spacing="0.5" opacity="0.7">BIOTHERAPEUTICS INITIATIVE</text>
+          </svg>
+        </a>
+
+        <nav class="site-nav" role="navigation" aria-label="Main navigation">
+          <a href="index.html" class="nav-link" aria-current="page">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <div class="nav-dropdown">
+            <button class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="research-dropdown">
+              Research
+              <svg class="chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="nav-dropdown-menu" id="research-dropdown" role="menu">
+              <a href="research/index.html" role="menuitem">Research Overview</a>
+              <hr class="dropdown-divider">
+              <a href="research/gene-preservation.html" role="menuitem">Gene Preservation</a>
+              <a href="research/cloning.html" role="menuitem">Cloning</a>
+              <a href="research/longevity.html" role="menuitem">Longevity</a>
+              <a href="research/anti-aging.html" role="menuitem">Anti-Aging</a>
+              <a href="research/immunotherapy.html" role="menuitem">Immunotherapy</a>
+              <a href="research/autologous-therapies.html" role="menuitem">Autologous Therapies</a>
+            </div>
+          </div>
+          <a href="ethics.html" class="nav-link">Ethics</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+            <!-- Moon icon -->
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <!-- Sun icon -->
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+              <line x1="12" y1="1" x2="12" y2="3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="12" y1="21" x2="12" y2="23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="1" y1="12" x2="3" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="21" y1="12" x2="23" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+
+          <button class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="3" y1="17" x2="21" y2="17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile nav -->
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <details>
+          <summary style="list-style:none; cursor:pointer; font-size:var(--text-sm); font-weight:500; padding:var(--sp-3) var(--sp-4); border-radius:var(--radius); color:var(--text-muted);">Research</summary>
+          <div class="mobile-nav-subnav">
+            <a href="research/index.html">Research Overview</a>
+            <a href="research/gene-preservation.html">Gene Preservation</a>
+            <a href="research/cloning.html">Cloning</a>
+            <a href="research/longevity.html">Longevity</a>
+            <a href="research/anti-aging.html">Anti-Aging</a>
+            <a href="research/immunotherapy.html">Immunotherapy</a>
+            <a href="research/autologous-therapies.html">Autologous Therapies</a>
+          </div>
+        </details>
+        <a href="ethics.html">Ethics</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content">
+
+    <!-- Hero -->
+    <section class="hero home-hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="overline">One Health Biotherapeutics Initiative</span>
+          <h1>Advancing Biotherapeutics<br>Across Species</h1>
+          <p class="hero-lead">
+            We are an academic initiative at the intersection of veterinary medicine and human biomedicine — accelerating scientific progress in gene preservation, cloning, longevity, immunotherapy, and autologous cellular therapies.
+          </p>
+          <div class="hero-actions">
+            <a href="research/index.html" class="btn btn--primary">Explore Research</a>
+            <a href="contact.html" class="btn btn--ghost">Collaborate with Us</a>
+          </div>
+        </div>
+        <!-- Background helix motif -->
+        <svg class="hero-motif" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+          <path d="M40 10 Q80 60 100 100 Q120 140 160 190" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+          <path d="M160 10 Q120 60 100 100 Q80 140 40 190" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+          <line x1="40" y1="10" x2="160" y2="10" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <line x1="50" y1="50" x2="150" y2="50" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <line x1="40" y1="100" x2="160" y2="100" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <line x1="50" y1="150" x2="150" y2="150" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <line x1="40" y1="190" x2="160" y2="190" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Research Areas -->
+    <section>
+      <div class="container">
+        <div class="section-header">
+          <span class="overline">Research Areas</span>
+          <h2>Six Pillars of Biotherapeutic Research</h2>
+          <p>Our work spans foundational sciences and translational applications — from genomic biobanking to next-generation immunotherapy — with veterinary medicine as the primary focus and human biomedicine as a parallel horizon.</p>
+        </div>
+
+        <div class="card-grid">
+
+          <!-- Gene Preservation -->
+          <a href="research/gene-preservation.html" class="research-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="17" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity="0.06"/>
+                <circle cx="24" cy="24" r="12" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 2" fill="none" opacity="0.4"/>
+                <path d="M18 20 Q21 18 24 20 Q27 22 30 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M18 24 Q21 22 24 24 Q27 26 30 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5"/>
+                <path d="M18 28 Q21 26 24 28 Q27 30 30 28" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <line x1="18" y1="20" x2="18" y2="28" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.35"/>
+                <line x1="30" y1="20" x2="30" y2="28" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.35"/>
+              </svg>
+            </div>
+            <div class="card-title">Gene Preservation</div>
+            <div class="card-desc">Somatic cell cryopreservation, germplasm banking, and biobanking protocols for companion animals and endangered species.</div>
+            <span class="card-link">Read more</span>
+          </a>
+
+          <!-- Cloning -->
+          <a href="research/cloning.html" class="research-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="16" cy="26" rx="10" ry="11" stroke="currentColor" stroke-width="1.8" fill="currentColor" fill-opacity="0.07"/>
+                <ellipse cx="32" cy="26" rx="10" ry="11" stroke="currentColor" stroke-width="1.8" fill="currentColor" fill-opacity="0.07"/>
+                <circle cx="16" cy="26" r="4" stroke="currentColor" stroke-width="1.4" fill="currentColor" fill-opacity="0.2"/>
+                <circle cx="32" cy="26" r="4" stroke="currentColor" stroke-width="1.4" fill="currentColor" fill-opacity="0.2"/>
+                <path d="M22 18 L26 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <polygon points="26,15.5 29,18 26,20.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="card-title">Cloning</div>
+            <div class="card-desc">Somatic cell nuclear transfer (SCNT) in veterinary contexts — scientific status, responsible applications, and research boundaries.</div>
+            <span class="card-link">Read more</span>
+          </a>
+
+          <!-- Longevity -->
+          <a href="research/longevity.html" class="research-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 8 L36 8 L24 24 L36 40 L12 40 L24 24 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="currentColor" fill-opacity="0.07"/>
+                <path d="M14 10 L34 10 L24 22 Z" fill="currentColor" fill-opacity="0.25"/>
+                <path d="M22 38 L26 38 L24 34 Z" fill="currentColor" fill-opacity="0.35"/>
+                <line x1="24" y1="4" x2="24" y2="7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="24" y1="41" x2="24" y2="44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="card-title">Longevity</div>
+            <div class="card-desc">Comparative biogerontology and senolytics research using canine and feline models, with translational relevance to human healthspan.</div>
+            <span class="card-link">Read more</span>
+          </a>
+
+          <!-- Anti-Aging -->
+          <a href="research/anti-aging.html" class="research-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="15" stroke="currentColor" stroke-width="2" stroke-dasharray="5 3"/>
+                <path d="M24 9 A15 15 0 0 1 39 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                <polygon points="39,18 39,24 33,24" fill="currentColor"/>
+                <circle cx="24" cy="24" r="2.5" fill="currentColor" fill-opacity="0.5"/>
+                <circle cx="18" cy="22" r="1.5" fill="currentColor" fill-opacity="0.3"/>
+                <circle cx="30" cy="26" r="1.5" fill="currentColor" fill-opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="card-title">Anti-Aging</div>
+            <div class="card-desc">Cellular reprogramming, epigenetic clock research, and interventional studies in animal models — rigorously distinguished from clinical claims.</div>
+            <span class="card-link">Read more</span>
+          </a>
+
+          <!-- Immunotherapy -->
+          <a href="research/immunotherapy.html" class="research-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="11" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity="0.08"/>
+                <line x1="24" y1="13" x2="24" y2="8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="24" y1="35" x2="24" y2="40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="13" y1="24" x2="8" y2="24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="35" y1="24" x2="40" y2="24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M24 24 L20 19 M24 24 L28 19 M24 24 L24 27" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="24" cy="24" r="4" fill="currentColor" fill-opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="card-title">Immunotherapy</div>
+            <div class="card-desc">CAR-T and CAR-NK platforms in veterinary oncology, checkpoint inhibitor research, and comparative oncology bridging to human trials.</div>
+            <span class="card-link">Read more</span>
+          </a>
+
+          <!-- Autologous Therapies -->
+          <a href="research/autologous-therapies.html" class="research-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="12" r="5" stroke="currentColor" stroke-width="1.8" fill="currentColor" fill-opacity="0.12"/>
+                <path d="M24 18 L24 26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 2"/>
+                <circle cx="24" cy="34" r="7" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity="0.1"/>
+                <line x1="21" y1="31" x2="27" y2="37" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="27" y1="31" x2="21" y2="37" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M31 34 Q38 28 36 20 Q34 14 28 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none" opacity="0.5"/>
+                <polygon points="28,9 28,14 33,12" fill="currentColor" opacity="0.5"/>
+              </svg>
+            </div>
+            <div class="card-title">Autologous Therapies</div>
+            <div class="card-desc">MSC/PRP autologous preparations, AAV-mediated gene delivery, and patient-specific manufacturing in veterinary and translational contexts.</div>
+            <span class="card-link">Read more</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- One Health framing -->
+    <section class="one-health-strip">
+      <div class="container">
+        <div class="cols">
+          <div>
+            <span class="overline">The One Health Framework</span>
+            <h2>Where Veterinary and Human Medicine Converge</h2>
+            <p>The "One Health" concept — formally endorsed by the <abbr title="World Health Organization">WHO</abbr>, <abbr title="World Organisation for Animal Health">WOAH</abbr>, and the <abbr title="Food and Agriculture Organization">FAO</abbr> — recognises that the health of people, animals, and ecosystems are inextricably linked. OHBI applies this framework to biotherapeutics research.</p>
+            <p style="margin-top: var(--sp-4);">Companion animals, particularly dogs, are uniquely valuable biomedical models. They share our environments, develop spontaneous diseases that mirror human pathology, and possess immune systems of comparable complexity. Research advances in veterinary medicine routinely inform and accelerate human therapeutic development.</p>
+            <p style="margin-top: var(--sp-4);">Our initiative deliberately spans both domains — conducting primary research in veterinary settings while maintaining rigorous translational awareness of human medicine applications.</p>
+            <div style="margin-top: var(--sp-6);">
+              <a href="about.html" class="btn btn--ghost">Learn about our mission</a>
+            </div>
+          </div>
+          <div class="one-health-visual" aria-hidden="true">
+            <div class="venn-wrapper">
+              <div class="venn-circle venn-animal" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;">
+                <svg viewBox="0 0 48 48" fill="none" width="32" height="32">
+                  <path d="M24 36 C18 36 13 30 13 25 C13 21 17 19 24 19 C31 19 35 21 35 25 C35 30 30 36 24 36Z" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-width="1.5"/>
+                  <ellipse cx="16" cy="17" rx="3" ry="2.2" fill="currentColor" fill-opacity="0.4" transform="rotate(-15 16 17)"/>
+                  <ellipse cx="24" cy="14" rx="3" ry="2.2" fill="currentColor" fill-opacity="0.4"/>
+                  <ellipse cx="32" cy="17" rx="3" ry="2.2" fill="currentColor" fill-opacity="0.4" transform="rotate(15 32 17)"/>
+                </svg>
+                <span style="font-size:11px;">Animal</span>
+              </div>
+              <div class="venn-circle venn-human" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;">
+                <svg viewBox="0 0 24 24" fill="none" width="28" height="28">
+                  <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="1.8" fill="currentColor" fill-opacity="0.2"/>
+                  <path d="M6 20 C6 16.7 8.7 14 12 14 C15.3 14 18 16.7 18 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                <span style="font-size:11px;">Human</span>
+              </div>
+              <div class="venn-label">One Health</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Band -->
+    <section class="cta-band">
+      <div class="container">
+        <span class="overline" style="color:rgba(255,255,255,0.65);">Academic Collaboration</span>
+        <h2>Partner with OHBI</h2>
+        <p>We welcome collaborations with academic institutions, veterinary clinicians, research hospitals, and scientific partners committed to advancing responsible biotherapeutics. If your work intersects with any of our research pillars, we invite you to reach out.</p>
+        <div style="display:flex;gap:var(--sp-3);justify-content:center;flex-wrap:wrap;">
+          <a href="contact.html" class="btn btn--primary">Get in Touch</a>
+          <a href="ethics.html" class="btn btn--ghost">Our Ethics Framework</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo" style="color:var(--accent);" aria-label="OHBI Home">
+            <svg viewBox="0 0 200 40" fill="none" height="32" aria-hidden="true">
+              <g transform="translate(0,4)">
+                <path d="M4 4 Q10 10 16 16 Q22 22 28 28" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+                <path d="M28 4 Q22 10 16 16 Q10 22 4 28" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.5"/>
+                <line x1="4" y1="4" x2="28" y2="4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.35"/>
+                <line x1="4" y1="16" x2="28" y2="16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.35"/>
+                <line x1="4" y1="28" x2="28" y2="28" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.35"/>
+              </g>
+              <text x="38" y="16" font-family="Georgia,serif" font-size="13" font-weight="700" fill="currentColor" letter-spacing="0.3">ONE HEALTH</text>
+              <text x="38" y="30" font-family="Georgia,serif" font-size="9" fill="currentColor" letter-spacing="0.5" opacity="0.7">BIOTHERAPEUTICS INITIATIVE</text>
+            </svg>
+          </a>
+          <p>An academic initiative bridging veterinary and human medicine through research in genomics, cellular therapies, longevity, and immunobiology.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation — Pages">
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="research/index.html">Research</a></li>
+            <li><a href="ethics.html">Ethics</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Footer navigation — Research">
+          <h3>Research Areas</h3>
+          <ul>
+            <li><a href="research/gene-preservation.html">Gene Preservation</a></li>
+            <li><a href="research/cloning.html">Cloning</a></li>
+            <li><a href="research/longevity.html">Longevity</a></li>
+            <li><a href="research/anti-aging.html">Anti-Aging</a></li>
+            <li><a href="research/immunotherapy.html">Immunotherapy</a></li>
+            <li><a href="research/autologous-therapies.html">Autologous Therapies</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 One Health Biotherapeutics Initiative. All rights reserved.</p>
+        <p><a href="mailto:info@onehealthbio.org" style="color:var(--accent);">info@onehealthbio.org</a></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+/* ===================================================
+   pages.css — Page-specific refinements
+   One Health Biotherapeutics Initiative
+   =================================================== */
+
+/* ===== HOME PAGE ===== */
+.home-hero {
+  background: linear-gradient(
+    135deg,
+    var(--surface) 0%,
+    color-mix(in srgb, var(--accent) 4%, var(--bg)) 100%
+  );
+  border-bottom: 1px solid var(--border);
+}
+
+.home-hero .hero-motif {
+  opacity: 0.06;
+}
+
+/* One Health framing strip */
+.one-health-strip {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding-block: var(--sp-16);
+}
+
+.one-health-strip .cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-12);
+  align-items: center;
+}
+
+.one-health-strip h2 { margin-bottom: var(--sp-4); }
+.one-health-strip p  { color: var(--text-muted); }
+.one-health-strip p + p { margin-top: var(--sp-3); }
+
+.one-health-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.venn-wrapper {
+  position: relative;
+  width: 260px;
+  height: 180px;
+}
+
+.venn-circle {
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.venn-animal {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  left: 0; top: 10px;
+}
+
+.venn-human {
+  background: color-mix(in srgb, var(--accent-2) 10%, transparent);
+  border: 2px solid var(--accent-2);
+  color: var(--accent-2);
+  right: 0; top: 10px;
+}
+
+.venn-label {
+  position: absolute;
+  bottom: 0; left: 50%;
+  transform: translateX(-50%);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .one-health-strip .cols { grid-template-columns: 1fr; }
+  .one-health-visual { display: none; }
+}
+
+/* ===== ABOUT PAGE ===== */
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--sp-4);
+  margin-top: var(--sp-8);
+}
+
+.value-item {
+  padding: var(--sp-6);
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.value-item h4 { margin-bottom: var(--sp-2); font-size: var(--text-base); }
+.value-item p  { font-size: var(--text-sm); color: var(--text-muted); }
+
+/* ===== RESEARCH OVERVIEW ===== */
+.research-intro {
+  max-width: 68ch;
+  margin-bottom: var(--sp-12);
+}
+
+/* ===== 404 PAGE ===== */
+.not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-block: var(--sp-32);
+  gap: var(--sp-6);
+}
+
+.not-found .code-404 {
+  font-family: var(--font-serif);
+  font-size: 6rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  opacity: 0.3;
+}
+
+.not-found h1 { font-size: var(--text-2xl); }
+.not-found p  { color: var(--text-muted); }
+
+/* ===== RESPONSIVE UTILITIES ===== */
+@media (max-width: 640px) {
+  h1 { font-size: var(--text-3xl); }
+  h2 { font-size: var(--text-2xl); }
+  section { padding-block: var(--sp-16); }
+
+  .hero { padding-block: var(--sp-16) var(--sp-12); }
+  .hero-motif { display: none; }
+  .hero-actions { flex-direction: column; }
+  .hero-actions .btn { width: 100%; justify-content: center; }
+
+  .stat-row { gap: var(--sp-6); }
+  .card-grid { grid-template-columns: 1fr; }
+}

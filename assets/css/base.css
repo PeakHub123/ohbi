@@ -1,0 +1,229 @@
+/* ===================================================
+   base.css — Design tokens, reset, typography, layout
+   One Health Biotherapeutics Initiative
+   =================================================== */
+
+/* --- Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap');
+
+/* --- Design Tokens (Light mode) --- */
+:root {
+  /* Colors */
+  --bg:          #FAFAF7;
+  --surface:     #FFFFFF;
+  --surface-2:   #F3F4F6;
+  --text:        #111827;
+  --text-muted:  #4B5563;
+  --accent:      #0F766E;
+  --accent-dark: #0D5F58;
+  --accent-2:    #1E3A8A;
+  --border:      #E5E7EB;
+  --border-soft: #F3F4F6;
+  --shadow:      0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.05);
+  --shadow-md:   0 4px 12px rgba(0,0,0,.09);
+  --shadow-lg:   0 8px 24px rgba(0,0,0,.10);
+
+  /* Typography */
+  --font-serif: 'Source Serif 4', 'Source Serif Pro', Georgia, serif;
+  --font-sans:  'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Type Scale (major third — 1.250) */
+  --text-xs:   0.8rem;
+  --text-sm:   0.9rem;
+  --text-base: 1.0625rem;   /* 17px */
+  --text-lg:   1.25rem;
+  --text-xl:   1.5625rem;
+  --text-2xl:  1.953rem;
+  --text-3xl:  2.441rem;
+  --text-4xl:  3.052rem;
+  --text-5xl:  3.815rem;
+
+  /* Spacing */
+  --sp-1:  0.25rem;
+  --sp-2:  0.5rem;
+  --sp-3:  0.75rem;
+  --sp-4:  1rem;
+  --sp-6:  1.5rem;
+  --sp-8:  2rem;
+  --sp-12: 3rem;
+  --sp-16: 4rem;
+  --sp-24: 6rem;
+  --sp-32: 8rem;
+
+  /* Layout */
+  --max-prose:  72ch;
+  --max-wide:   1200px;
+  --max-site:   1360px;
+
+  /* Motion */
+  --transition: 150ms ease;
+  --transition-theme: color 150ms ease, background-color 150ms ease, border-color 150ms ease;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius:    8px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+}
+
+/* --- Dark Mode --- */
+html.dark {
+  --bg:          #0B1220;
+  --surface:     #111827;
+  --surface-2:   #1A2235;
+  --text:        #E5E7EB;
+  --text-muted:  #9CA3AF;
+  --accent:      #2DD4BF;
+  --accent-dark: #14B8A6;
+  --accent-2:    #93C5FD;
+  --border:      #1F2937;
+  --border-soft: #1A2235;
+  --shadow:      0 1px 3px rgba(0,0,0,.3), 0 1px 2px rgba(0,0,0,.2);
+  --shadow-md:   0 4px 12px rgba(0,0,0,.35);
+  --shadow-lg:   0 8px 24px rgba(0,0,0,.4);
+}
+
+/* --- Reset --- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  transition: var(--transition-theme);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.65;
+  transition: var(--transition-theme);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Typography --- */
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-serif);
+  line-height: 1.2;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: var(--text-4xl); }
+h2 { font-size: var(--text-3xl); }
+h3 { font-size: var(--text-2xl); }
+h4 { font-size: var(--text-xl);  }
+h5 { font-size: var(--text-lg);  }
+
+p { max-width: var(--max-prose); }
+p + p { margin-top: var(--sp-4); }
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color var(--transition);
+}
+a:hover { color: var(--accent-dark); }
+
+ul, ol { padding-left: var(--sp-6); }
+li + li { margin-top: var(--sp-2); }
+
+strong { font-weight: 600; }
+em { font-style: italic; }
+
+abbr[title] { text-decoration: underline dotted; cursor: help; }
+
+/* --- Skip Link (accessibility) --- */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: var(--sp-4);
+  z-index: 9999;
+  background: var(--accent);
+  color: #fff;
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--radius);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-decoration: none;
+  transition: top var(--transition);
+}
+.skip-link:focus { top: var(--sp-4); }
+
+/* --- Focus Ring --- */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+
+/* --- Layout Utilities --- */
+.container {
+  width: 100%;
+  max-width: var(--max-wide);
+  margin-inline: auto;
+  padding-inline: var(--sp-6);
+}
+
+.container--wide {
+  max-width: var(--max-site);
+}
+
+.container--prose {
+  max-width: var(--max-prose);
+  margin-inline: auto;
+  padding-inline: var(--sp-6);
+}
+
+main { flex: 1; }
+
+section { padding-block: var(--sp-24); }
+
+/* Horizontal separator */
+.divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin-block: var(--sp-12);
+}
+
+/* --- Text Utilities --- */
+.text-serif  { font-family: var(--font-serif); }
+.text-muted  { color: var(--text-muted); }
+.text-accent { color: var(--accent); }
+.text-center { text-align: center; }
+.text-sm     { font-size: var(--text-sm); }
+.text-xs     { font-size: var(--text-xs); }
+
+/* --- Overline label --- */
+.overline {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: var(--sp-3);
+}
+
+/* --- Screen-reader only --- */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+}
+
+/* --- Responsive images --- */
+img, svg { max-width: 100%; display: block; }
+
+/* --- Scrollbar styling (webkit) --- */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }

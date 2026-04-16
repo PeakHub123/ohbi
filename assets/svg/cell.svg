@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img">
+  <title>Cell</title>
+  <!-- Outer membrane -->
+  <ellipse cx="24" cy="24" rx="20" ry="18" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity="0.06"/>
+  <!-- Nucleus -->
+  <ellipse cx="24" cy="24" rx="9" ry="8" stroke="currentColor" stroke-width="1.8" fill="currentColor" fill-opacity="0.12"/>
+  <!-- Nucleolus -->
+  <circle cx="24" cy="24" r="3" fill="currentColor" fill-opacity="0.4"/>
+  <!-- Organelles -->
+  <ellipse cx="11" cy="20" rx="3" ry="2" fill="currentColor" fill-opacity="0.25" transform="rotate(-20 11 20)"/>
+  <ellipse cx="37" cy="30" rx="3" ry="2" fill="currentColor" fill-opacity="0.25" transform="rotate(15 37 30)"/>
+  <ellipse cx="34" cy="16" rx="2.5" ry="1.8" fill="currentColor" fill-opacity="0.2" transform="rotate(40 34 16)"/>
+</svg>

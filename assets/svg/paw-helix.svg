@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img">
+  <title>Veterinary Bioscience — Paw and Helix</title>
+  <!-- Paw pad -->
+  <path d="M24 36 C18 36 13 30 13 25 C13 21 17 19 24 19 C31 19 35 21 35 25 C35 30 30 36 24 36Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.5"/>
+  <!-- Toe pads -->
+  <ellipse cx="16" cy="17" rx="3.2" ry="2.4" fill="currentColor" fill-opacity="0.3" transform="rotate(-15 16 17)"/>
+  <ellipse cx="24" cy="14" rx="3.2" ry="2.4" fill="currentColor" fill-opacity="0.3"/>
+  <ellipse cx="32" cy="17" rx="3.2" ry="2.4" fill="currentColor" fill-opacity="0.3" transform="rotate(15 32 17)"/>
+  <!-- Mini helix on paw -->
+  <path d="M20 25 Q22 22 24 25 Q26 28 28 25" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  <path d="M20 25 Q22 28 24 25 Q26 22 28 25" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none" opacity="0.45"/>
+  <line x1="20" y1="25" x2="28" y2="25" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.3"/>
+</svg>

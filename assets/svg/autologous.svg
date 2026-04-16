@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img">
+  <title>Autologous Cellular and Gene Therapies</title>
+  <!-- Patient silhouette (simple) -->
+  <circle cx="24" cy="12" r="5" stroke="currentColor" stroke-width="1.8" fill="currentColor" fill-opacity="0.12"/>
+  <!-- Circular loop: cell extracted → modified → returned -->
+  <path d="M24 18 L24 30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 2"/>
+  <!-- Modified cell -->
+  <circle cx="24" cy="34" r="7" stroke="currentColor" stroke-width="2" fill="currentColor" fill-opacity="0.1"/>
+  <!-- Gene edit mark (X inside) -->
+  <line x1="21" y1="31" x2="27" y2="37" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="27" y1="31" x2="21" y2="37" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Return arrow -->
+  <path d="M31 34 Q38 28 36 20 Q34 14 28 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <polygon points="28,9 28,14 33,12" fill="currentColor" opacity="0.5"/>
+</svg>

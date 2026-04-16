@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img">
+  <title>Anti-Aging Research</title>
+  <!-- Circle with renewal arrows -->
+  <circle cx="24" cy="24" r="15" stroke="currentColor" stroke-width="2" stroke-dasharray="5 3"/>
+  <!-- Arrow clockwise -->
+  <path d="M24 9 A15 15 0 0 1 39 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <polygon points="39,18 39,24 33,24" fill="currentColor"/>
+  <!-- Epigenetic mark dots -->
+  <circle cx="24" cy="24" r="2.5" fill="currentColor" fill-opacity="0.5"/>
+  <circle cx="18" cy="22" r="1.5" fill="currentColor" fill-opacity="0.3"/>
+  <circle cx="30" cy="26" r="1.5" fill="currentColor" fill-opacity="0.3"/>
+</svg>

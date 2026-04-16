@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img">
+  <title>DNA Helix</title>
+  <path d="M12 6 Q20 14 24 24 Q28 34 36 42" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M36 6 Q28 14 24 24 Q20 34 12 42" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <line x1="12" y1="6" x2="36" y2="6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+  <line x1="15" y1="14" x2="33" y2="14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+  <line x1="13" y1="24" x2="35" y2="24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+  <line x1="15" y1="34" x2="33" y2="34" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+  <line x1="12" y1="42" x2="36" y2="42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+</svg>
